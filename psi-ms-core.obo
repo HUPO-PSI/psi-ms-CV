@@ -1,7 +1,7 @@
 format-version: 1.2
-data-version: 4.2.18
-date: 19:11:2026 10:10
-saved-by: Justin Sing
+data-version: 4.2.19
+date: 28:11:2026 22:01
+saved-by: Yasin El Abiead
 default-namespace: MS
 subsetdef: core "Core community curated PSI-MS controlled vocabulary"
 subsetdef: columns "PSI-MS Chromatographic column models (from RepoRT)"
@@ -24719,7 +24719,6 @@ name: data independent acquisition from dissociation of full mass range
 def: "Data independent mass spectrometer acquisition method wherein the full mass range is fragmented. Examples of such an approach include MS^E, AIF, and bbCID." [PSI:MS]
 subset: core
 is_a: MS:1003216 ! dissociation of full mass range
-is_a: MS:1003219 ! ion mobility separation
 is_a: MS:1003215 ! data-independent acquisition
 is_a: MS:1003213 ! mass spectrometry acquisition method
 
@@ -30348,6 +30347,104 @@ synonym: "JMOD" EXACT []
 def: "Software for joint modeling of mass spectra in multiplexed data-independent acquisition proteomics." [PSI:MS, DOI:10.1101/2025.05.22.655512, https://github.com/ParallelSquared/JMod]
 subset: core
 is_a: MS:1001456 ! analysis software
+
+[Term]
+id: MS:1004065
+name: voltage chromatogram
+def: "Representation of an electric potential of the instrument versus time, such as a spray, capillary, emitter or lens voltage." [PSI:MS]
+subset: core
+is_a: MS:1000626 ! chromatogram type
+
+[Term]
+id: MS:1004066
+name: voltage array
+def: "A data array of electric potential measurements." [PSI:MS]
+subset: core
+xref: binary-data-type:MS\:1000521 "32-bit float"
+xref: binary-data-type:MS\:1000523 "64-bit float"
+is_a: MS:1000513 ! binary data array
+relationship: has_units UO:0000218 ! volt
+relationship: has_units UO:0000248 ! kilovolt
+
+[Term]
+id: MS:1004067
+name: electric current chromatogram
+def: "Representation of an electric current of the instrument versus time, such as a spray, corona discharge or filament emission current." [PSI:MS]
+subset: core
+is_a: MS:1000626 ! chromatogram type
+
+[Term]
+id: MS:1004068
+name: electric current array
+def: "A data array of electric current measurements." [PSI:MS]
+subset: core
+xref: binary-data-type:MS\:1000521 "32-bit float"
+xref: binary-data-type:MS\:1000523 "64-bit float"
+is_a: MS:1000513 ! binary data array
+relationship: has_units UO:0000011 ! ampere
+relationship: has_units UO:0000037 ! milliampere
+relationship: has_units UO:0000038 ! microampere
+
+[Term]
+id: MS:1004069
+name: solvent composition chromatogram
+def: "Representation of the composition of the chromatographic mobile phase versus time, such as the percentage of one solvent delivered by the pump." [PSI:MS]
+subset: core
+synonym: "gradient chromatogram" RELATED []
+is_a: MS:1000626 ! chromatogram type
+
+[Term]
+id: MS:1004070
+name: solvent composition array
+def: "A data array of mobile phase compositions, each the percentage of one solvent in the mobile phase." [PSI:MS]
+subset: core
+xref: binary-data-type:MS\:1000521 "32-bit float"
+xref: binary-data-type:MS\:1000523 "64-bit float"
+is_a: MS:1000513 ! binary data array
+relationship: has_units UO:0000187 ! percent
+
+[Term]
+id: MS:1004071
+name: detector signal chromatogram
+def: "Representation of the signal of a chromatography detector other than a mass spectrometer or an electromagnetic radiation detector versus time, such as a charged aerosol, refractive index or conductivity detector, or an analog input that records an external detector." [PSI:MS]
+subset: core
+is_a: MS:1000626 ! chromatogram type
+
+[Term]
+id: MS:1004072
+name: saturated peak array
+def: "A data array of per-peak flags: 1 for a peak that reached the limit of the detector or digitizer, 0 otherwise." [PSI:MS]
+subset: core
+xref: binary-data-type:MS\:1000519 "32-bit integer"
+xref: binary-data-type:MS\:1000522 "64-bit integer"
+is_a: MS:1000513 ! binary data array
+
+[Term]
+id: MS:1004073
+name: merged peak array
+def: "A data array of per-peak flags: 1 for a peak that was formed by merging several peaks into one, 0 otherwise." [PSI:MS]
+subset: core
+xref: binary-data-type:MS\:1000519 "32-bit integer"
+xref: binary-data-type:MS\:1000522 "64-bit integer"
+is_a: MS:1000513 ! binary data array
+
+[Term]
+id: MS:1004074
+name: artefact peak array
+def: "A data array of per-peak flags: 1 for a peak that the acquisition software marks as an artefact rather than an ion, such as a Fourier transform side lobe or harmonic, 0 otherwise." [PSI:MS]
+subset: core
+xref: binary-data-type:MS\:1000519 "32-bit integer"
+xref: binary-data-type:MS\:1000522 "64-bit integer"
+is_a: MS:1000513 ! binary data array
+
+[Term]
+id: MS:1004075
+name: reference peak array
+def: "A data array of per-peak flags: 1 for a peak that belongs to a lock mass or internal calibrant, 0 otherwise." [PSI:MS]
+subset: core
+xref: binary-data-type:MS\:1000519 "32-bit integer"
+xref: binary-data-type:MS\:1000522 "64-bit integer"
+is_a: MS:1000513 ! binary data array
 
 [Term]
 id: MS:4000000
