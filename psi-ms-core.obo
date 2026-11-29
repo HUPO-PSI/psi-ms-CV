@@ -1,7 +1,7 @@
 format-version: 1.2
-data-version: 4.2.18
-date: 19:11:2026 10:10
-saved-by: Justin Sing
+data-version: 4.2.19
+date: 29:11:2026 11:56
+saved-by: Yasin El Abiead
 default-namespace: MS
 subsetdef: core "Core community curated PSI-MS controlled vocabulary"
 subsetdef: columns "PSI-MS Chromatographic column models (from RepoRT)"
@@ -24719,7 +24719,6 @@ name: data independent acquisition from dissociation of full mass range
 def: "Data independent mass spectrometer acquisition method wherein the full mass range is fragmented. Examples of such an approach include MS^E, AIF, and bbCID." [PSI:MS]
 subset: core
 is_a: MS:1003216 ! dissociation of full mass range
-is_a: MS:1003219 ! ion mobility separation
 is_a: MS:1003215 ! data-independent acquisition
 is_a: MS:1003213 ! mass spectrometry acquisition method
 
