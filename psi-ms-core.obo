@@ -1,6 +1,6 @@
 format-version: 1.2
 data-version: 4.2.19
-date: 28:11:2026 22:01
+date: 29:11:2026 11:56
 saved-by: Yasin El Abiead
 default-namespace: MS
 subsetdef: core "Core community curated PSI-MS controlled vocabulary"
@@ -24719,6 +24719,7 @@ name: data independent acquisition from dissociation of full mass range
 def: "Data independent mass spectrometer acquisition method wherein the full mass range is fragmented. Examples of such an approach include MS^E, AIF, and bbCID." [PSI:MS]
 subset: core
 is_a: MS:1003216 ! dissociation of full mass range
+is_a: MS:1003219 ! ion mobility separation
 is_a: MS:1003215 ! data-independent acquisition
 is_a: MS:1003213 ! mass spectrometry acquisition method
 
@@ -30350,7 +30351,7 @@ is_a: MS:1001456 ! analysis software
 
 [Term]
 id: MS:1004065
-name: voltage chromatogram
+name: voltage trace
 def: "Representation of an electric potential of the instrument versus time, such as a spray, capillary, emitter or lens voltage." [PSI:MS]
 subset: core
 is_a: MS:1000626 ! chromatogram type
@@ -30368,7 +30369,7 @@ relationship: has_units UO:0000248 ! kilovolt
 
 [Term]
 id: MS:1004067
-name: electric current chromatogram
+name: electric current trace
 def: "Representation of an electric current of the instrument versus time, such as a spray, corona discharge or filament emission current." [PSI:MS]
 subset: core
 is_a: MS:1000626 ! chromatogram type
@@ -30412,38 +30413,10 @@ is_a: MS:1000626 ! chromatogram type
 
 [Term]
 id: MS:1004072
-name: saturated peak array
-def: "A data array of per-peak flags: 1 for a peak that reached the limit of the detector or digitizer, 0 otherwise." [PSI:MS]
+name: Thermo peak flags array
+def: "A data array of the per-peak flags of Thermo Fisher Scientific acquisition software, each value the sum of the bit values of the flags set on the peak (0 for none), as in the PeakOptions flags of Thermo's RawFileReader library: 1 saturated (the peak reached the limit of the detector or digitizer), 2 fragmented, 4 merged (formed by merging several peaks into one), 8 exception (an artefact rather than an ion, such as a Fourier transform side lobe or harmonic), 16 reference (a lock mass or internal calibrant), 32 modified." [PSI:MS]
 subset: core
 xref: binary-data-type:MS\:1000519 "32-bit integer"
-xref: binary-data-type:MS\:1000522 "64-bit integer"
-is_a: MS:1000513 ! binary data array
-
-[Term]
-id: MS:1004073
-name: merged peak array
-def: "A data array of per-peak flags: 1 for a peak that was formed by merging several peaks into one, 0 otherwise." [PSI:MS]
-subset: core
-xref: binary-data-type:MS\:1000519 "32-bit integer"
-xref: binary-data-type:MS\:1000522 "64-bit integer"
-is_a: MS:1000513 ! binary data array
-
-[Term]
-id: MS:1004074
-name: artefact peak array
-def: "A data array of per-peak flags: 1 for a peak that the acquisition software marks as an artefact rather than an ion, such as a Fourier transform side lobe or harmonic, 0 otherwise." [PSI:MS]
-subset: core
-xref: binary-data-type:MS\:1000519 "32-bit integer"
-xref: binary-data-type:MS\:1000522 "64-bit integer"
-is_a: MS:1000513 ! binary data array
-
-[Term]
-id: MS:1004075
-name: reference peak array
-def: "A data array of per-peak flags: 1 for a peak that belongs to a lock mass or internal calibrant, 0 otherwise." [PSI:MS]
-subset: core
-xref: binary-data-type:MS\:1000519 "32-bit integer"
-xref: binary-data-type:MS\:1000522 "64-bit integer"
 is_a: MS:1000513 ! binary data array
 
 [Term]
