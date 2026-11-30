@@ -1,6 +1,6 @@
 format-version: 1.2
 data-version: 4.2.19
-date: 29:11:2026 11:56
+date: 30:11:2026 10:47
 saved-by: Yasin El Abiead
 default-namespace: MS
 subsetdef: core "Core community curated PSI-MS controlled vocabulary"
@@ -30388,16 +30388,16 @@ relationship: has_units UO:0000038 ! microampere
 
 [Term]
 id: MS:1004069
-name: solvent composition chromatogram
-def: "Representation of the composition of the chromatographic mobile phase versus time, such as the percentage of one solvent delivered by the pump." [PSI:MS]
+name: solvent gradient chromatogram
+def: "Representation of the solvent gradient versus time, as the percentage of the pump flow delivered by one solvent channel (such as %B), whatever solvent the channel holds." [PSI:MS]
 subset: core
 synonym: "gradient chromatogram" RELATED []
 is_a: MS:1000626 ! chromatogram type
 
 [Term]
 id: MS:1004070
-name: solvent composition array
-def: "A data array of mobile phase compositions, each the percentage of one solvent in the mobile phase." [PSI:MS]
+name: solvent gradient array
+def: "A data array of solvent gradient values, each the percentage of the pump flow delivered by one solvent channel (such as %B)." [PSI:MS]
 subset: core
 xref: binary-data-type:MS\:1000521 "32-bit float"
 xref: binary-data-type:MS\:1000523 "64-bit float"
