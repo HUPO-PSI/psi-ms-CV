@@ -19,21 +19,7 @@ The vocabulary is maintained as two source files and released as two generated o
 ### Machine-readable replacements
 
 Obsolete terms use OBO `replaced_by: MS:...` clauses for explicit replacement
-targets. ROBOT exports these as OWL annotations using
-`http://purl.obolibrary.org/obo/IAO_0100001` ("term replaced by"). Branch-wide
-suggestions and replacements requiring a particular value use `consider:`
-instead; the original comments retain their explanatory context.
-
-`python scripts/annotate_replacements.py` previews annotations inferred from
-comments containing "replaced by". Add `--write` to update `psi-ms-core.obo`.
-The script checks that targets exist and are not obsolete, preserves existing
-comments and annotations, and is safe to rerun. Unresolved comments are reported
-and prevent writing. The historical `MS:1000102` comment's malformed `MS:100205`
-accession is explicitly resolved to `MS:1000205` and reported, without editing
-the comment. Other malformed accessions require review rather than guessing.
-The historical targets of `MS:1000327` and `MS:1000364` were also obsoleted
-without recorded successors. The script reports these as skipped, leaving the
-terms obsolete without adding replacement links.
+targets and `consider: MS:...` for alternative or qualified suggestions.
 
 ### Requesting a new term
 
