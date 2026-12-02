@@ -1,6 +1,6 @@
 format-version: 1.2
-data-version: 4.2.16
-date: 09:11:2026 13:39
+data-version: 4.2.19
+date: 02:12:2026 15:26
 saved-by: Julianus Pfeuffer
 default-namespace: MS
 subsetdef: core "Core community curated PSI-MS controlled vocabulary"
@@ -8798,6 +8798,7 @@ name: SEQUEST:deltacn
 def: "The SEQUEST result 'DeltaCn'." [PSI:PI]
 subset: core
 is_a: MS:1001143 ! PSM-level search engine specific statistic
+is_a: MS:1004051 ! PSM-level delta score
 relationship: has_value_type xsd:double ! The allowed value-type for this CV term
 
 [Term]
@@ -8927,6 +8928,7 @@ name: Mascot:expectation value
 def: "The Mascot result 'expectation value'." [PSI:PI]
 subset: core
 is_a: MS:1001143 ! PSM-level search engine specific statistic
+is_a: MS:1002353 ! PSM-level e-value
 relationship: has_value_type xsd:double ! The allowed value-type for this CV term
 
 [Term]
@@ -9970,6 +9972,7 @@ name: OMSSA:evalue
 def: "OMSSA E-value." [PSI:PI]
 subset: core
 is_a: MS:1001143 ! PSM-level search engine specific statistic
+is_a: MS:1002353 ! PSM-level e-value
 relationship: has_value_type xsd:double ! The allowed value-type for this CV term
 
 [Term]
@@ -9978,6 +9981,7 @@ name: OMSSA:pvalue
 def: "OMSSA p-value." [PSI:PI]
 subset: core
 is_a: MS:1001143 ! PSM-level search engine specific statistic
+is_a: MS:1002352 ! PSM-level p-value
 relationship: has_value_type xsd:double ! The allowed value-type for this CV term
 
 [Term]
@@ -9986,6 +9990,7 @@ name: X\!Tandem:expect
 def: "The X!Tandem expectation value." [PSI:PI]
 subset: core
 is_a: MS:1001143 ! PSM-level search engine specific statistic
+is_a: MS:1002353 ! PSM-level e-value
 relationship: has_value_type xsd:double ! The allowed value-type for this CV term
 
 [Term]
@@ -10651,6 +10656,7 @@ name: SpectraST:delta
 def: "SpectraST normalised difference between dot product of top hit and runner-up." [PSI:PI]
 subset: core
 is_a: MS:1001143 ! PSM-level search engine specific statistic
+is_a: MS:1004051 ! PSM-level delta score
 relationship: has_value_type xsd:double ! The allowed value-type for this CV term
 
 [Term]
@@ -11202,6 +11208,7 @@ name: percolator:PEP
 def: "Posterior error probability." [PSI:PI]
 subset: core
 is_a: MS:1001143 ! PSM-level search engine specific statistic
+is_a: MS:1004052 ! PSM-level posterior error probability
 relationship: has_value_type xsd:double ! The allowed value-type for this CV term
 
 [Term]
@@ -14290,6 +14297,7 @@ name: SQID:deltaScore
 def: "The SQID result 'deltaScore'." [PSI:PI]
 subset: core
 is_a: MS:1001143 ! PSM-level search engine specific statistic
+is_a: MS:1004051 ! PSM-level delta score
 
 [Term]
 id: MS:1001889
@@ -14392,6 +14400,7 @@ name: MaxQuant:PEP
 def: "The data type PEP (posterior error probability) produced by MaxQuant." [PSI:MS]
 subset: core
 is_a: MS:1001805 ! quantification datatype
+is_a: MS:1004052 ! PSM-level posterior error probability
 relationship: has_value_type xsd:double ! The allowed value-type for this CV term
 
 [Term]
@@ -15538,6 +15547,7 @@ name: ProteinProspector:expectation value
 def: "The ProteinProspector result 'Expectation value'." [PSI:PI]
 subset: core
 is_a: MS:1001143 ! PSM-level search engine specific statistic
+is_a: MS:1002353 ! PSM-level e-value
 relationship: has_value_type xsd:double ! The allowed value-type for this CV term
 
 [Term]
@@ -15630,6 +15640,7 @@ name: MS-GF:PEP
 def: "MS-GF posterior error probability." [PSI:PI]
 subset: core
 is_a: MS:1001143 ! PSM-level search engine specific statistic
+is_a: MS:1004052 ! PSM-level posterior error probability
 relationship: has_value_type xsd:double ! The allowed value-type for this CV term
 
 [Term]
@@ -17047,6 +17058,7 @@ name: SEQUEST:deltacnstar
 def: "The SEQUEST result 'DeltaCnStar'." [PSI:PI]
 subset: core
 is_a: MS:1001143 ! PSM-level search engine specific statistic
+is_a: MS:1004051 ! PSM-level delta score
 relationship: has_value_type xsd:double ! The allowed value-type for this CV term
 
 [Term]
@@ -17071,6 +17083,7 @@ name: Comet:deltacn
 def: "The Comet result 'DeltaCn'." [PSI:PI]
 subset: core
 is_a: MS:1001143 ! PSM-level search engine specific statistic
+is_a: MS:1004051 ! PSM-level delta score
 relationship: has_value_type xsd:double ! The allowed value-type for this CV term
 
 [Term]
@@ -17079,6 +17092,7 @@ name: Comet:deltacnstar
 def: "The Comet result 'DeltaCnStar'." [PSI:PI]
 subset: core
 is_a: MS:1001143 ! PSM-level search engine specific statistic
+is_a: MS:1004051 ! PSM-level delta score
 relationship: has_value_type xsd:double ! The allowed value-type for this CV term
 
 [Term]
@@ -17104,6 +17118,7 @@ def: "The Comet result 'Expectation value'." [PSI:PI]
 subset: core
 is_a: MS:1001153 ! search engine specific score
 is_a: MS:1001143 ! PSM-level search engine specific statistic
+is_a: MS:1002353 ! PSM-level e-value
 relationship: has_value_type xsd:double ! The allowed value-type for this CV term
 
 [Term]
@@ -17152,6 +17167,7 @@ name: Byonic:Delta Score
 def: "The drop in Byonic score from the top-scoring peptide to the next peptide with distinct sequence. In this computation, the same peptide with different modifications is not considered distinct." [PSI:PI]
 subset: core
 is_a: MS:1001143 ! PSM-level search engine specific statistic
+is_a: MS:1004051 ! PSM-level delta score
 relationship: has_order MS:1002108 ! higher score better
 relationship: has_value_type xsd:double ! The allowed value-type for this CV term
 
@@ -17161,6 +17177,7 @@ name: Byonic:DeltaMod Score
 def: "The drop in Byonic score from the top-scoring peptide to the next peptide different in any way, including placement of modifications. DeltaMod gives an indication of whether modifications are confidently localized; DeltaMod over 10.0 means that there is high likelihood that all modification placements are correct." [PSI:PI]
 subset: core
 is_a: MS:1001143 ! PSM-level search engine specific statistic
+is_a: MS:1004051 ! PSM-level delta score
 relationship: has_order MS:1002108 ! higher score better
 relationship: has_value_type xsd:double ! The allowed value-type for this CV term
 
@@ -17170,6 +17187,7 @@ name: Byonic:PEP
 def: "Byonic posterior error probability." [PSI:PI]
 subset: core
 is_a: MS:1001143 ! PSM-level search engine specific statistic
+is_a: MS:1004052 ! PSM-level posterior error probability
 relationship: has_order MS:1002109 ! lower score better
 relationship: has_value_type xsd:double ! The allowed value-type for this CV term
 
@@ -19308,6 +19326,7 @@ name: ProLuCID:deltacn
 def: "The ProLuCID result 'DeltaCn'." [PSI:PI]
 subset: core
 is_a: MS:1001143 ! PSM-level search engine specific statistic
+is_a: MS:1004051 ! PSM-level delta score
 relationship: has_value_type xsd:double ! The allowed value-type for this CV term
 
 [Term]
@@ -21618,6 +21637,7 @@ name: ProteomeDiscoverer:Delta Score
 def: "The Delta Score reported by Proteome Discoverer version 2." [PSI:PI]
 subset: core
 is_a: MS:1001143 ! PSM-level search engine specific statistic
+is_a: MS:1004051 ! PSM-level delta score
 relationship: has_value_type xsd:float ! The allowed value-type for this CV term
 
 [Term]
@@ -22870,6 +22890,7 @@ name: Andromeda:PEP
 def: "Posterior error probability of the best identified peptide of the Andromeda search engine." [PSI:PI]
 subset: core
 is_a: MS:1001143 ! PSM-level search engine specific statistic
+is_a: MS:1004052 ! PSM-level posterior error probability
 relationship: has_domain MS:1002305 ! value between 0 and 1 inclusive
 relationship: has_order MS:1002108 ! higher score better
 relationship: has_value_type xsd:double ! The allowed value-type for this CV term
@@ -23692,6 +23713,7 @@ name: MaxQuant-DIA PEP
 def: "PSM evidence PEP probability from MaxQuant-DIA algorithm." [PSI:MS]
 subset: core
 is_a: MS:1001143 ! PSM-level search engine specific statistic
+is_a: MS:1004052 ! PSM-level posterior error probability
 relationship: has_value_type xsd:double ! The allowed value-type for this CV term
 
 [Term]
@@ -23784,6 +23806,7 @@ name: OpenMS:ConsensusID PEP
 def: "The OpenMS ConsesusID tool posterior error probability" [PSI:MS]
 subset: core
 is_a: MS:1001143 ! PSM-level search engine specific statistic
+is_a: MS:1004052 ! PSM-level posterior error probability
 relationship: has_value_type xsd:double ! The allowed value-type for this CV term
 
 [Term]
@@ -23800,6 +23823,7 @@ name: OpenMS:Target-decoy PSM q-value
 def: "The OpenMS Target-decoy q-values at PSM level" [PSI:MS]
 subset: core
 is_a: MS:1001143 ! PSM-level search engine specific statistic
+is_a: MS:1002354 ! PSM-level q-value
 relationship: has_value_type xsd:double ! The allowed value-type for this CV term
 
 [Term]
@@ -25733,6 +25757,7 @@ name: XCorr rank
 def: "The rank of this PSM relative to all other PSMs involving this spectrum, when sorting by the XCorr score." [PSI:MS]
 subset: core
 is_a: MS:1001143 ! PSM-level search engine specific statistic
+is_a: MS:1004050 ! PSM-level rank
 relationship: has_value_type xsd:double ! The allowed value-type for this CV term
 
 [Term]
@@ -25765,6 +25790,7 @@ name: res-ev rank
 def: "The rank of this PSM relative to all other PSMs involving this spectrum, when sorting by the res-ev score." [PMID:30221945]
 subset: core
 is_a: MS:1001143 ! PSM-level search engine specific statistic
+is_a: MS:1004050 ! PSM-level rank
 relationship: has_value_type xsd:double ! The allowed value-type for this CV term
 
 [Term]
@@ -25789,6 +25815,7 @@ name: combined p-value rank
 def: "The rank of this PSM relative to all other PSMs involving this spectrum, when sorting by the combined p-value." [PMID:30221945]
 subset: core
 is_a: MS:1001143 ! PSM-level search engine specific statistic
+is_a: MS:1004050 ! PSM-level rank
 relationship: has_value_type xsd:double ! The allowed value-type for this CV term
 
 [Term]
@@ -26187,6 +26214,7 @@ def: "The Kojak expectation value for an individual peptide sequence." [PSI:PI]
 subset: core
 is_a: MS:1001153 ! search engine specific score
 is_a: MS:1001143 ! PSM-level search engine specific statistic
+is_a: MS:1002353 ! PSM-level e-value
 relationship: has_order MS:1002109 ! lower score better
 relationship: has_value_type xsd:double ! The allowed value-type for this CV term
 
@@ -26214,6 +26242,7 @@ name: Kojak:delta score
 def: "The difference between the top Kojak score and the next best Kojak score for a PSM." [PSI:PI]
 subset: core
 is_a: MS:1001143 ! PSM-level search engine specific statistic
+is_a: MS:1004051 ! PSM-level delta score
 relationship: has_order MS:1002108 ! higher score better
 relationship: has_value_type xsd:double ! The allowed value-type for this CV term
 
@@ -26223,6 +26252,7 @@ name: Kojak:rank
 def: "The rank of an individual peptide from the first pass of the Kojak scoring algorithm. Applies only to sequences in a crosslinked result." [PSI:PI]
 subset: core
 is_a: MS:1001143 ! PSM-level search engine specific statistic
+is_a: MS:1004050 ! PSM-level rank
 relationship: has_order MS:1002109 ! lower score better
 relationship: has_value_type xsd:int ! The allowed value-type for this CV term
 
@@ -26242,6 +26272,7 @@ def: "The Kojak expectation value for a crosslinked pair of peptide sequences." 
 subset: core
 is_a: MS:1001153 ! search engine specific score
 is_a: MS:1001143 ! PSM-level search engine specific statistic
+is_a: MS:1002353 ! PSM-level e-value
 relationship: has_order MS:1002109 ! lower score better
 relationship: has_value_type xsd:double ! The allowed value-type for this CV term
 
@@ -26340,6 +26371,7 @@ name: Andromeda:delta score
 def: "Score difference to the second best identified peptide with a different amino acid sequence." [PSI:PI]
 subset: core
 is_a: MS:1001143 ! PSM-level search engine specific statistic
+is_a: MS:1004051 ! PSM-level delta score
 relationship: has_order MS:1002108 ! higher score better
 relationship: has_value_type xsd:double ! The allowed value-type for this CV term
 
@@ -30261,6 +30293,80 @@ subset: core
 synonym: "7100 Capillary Electrophoresis System" EXACT []
 synonym: "G7100A" EXACT []
 is_a: MS:1004043 ! Agilent capillary electrophoresis system model
+
+[Term]
+id: MS:1004046
+name: Sage:Poisson score
+def: "Probability of matching exactly N peaks across all scored candidates (Pr(x=k))." [PSI:PI]
+subset: core
+is_a: MS:1001143 ! PSM-level search engine specific statistic
+relationship: has_domain MS:1002305 ! value between 0 and 1 inclusive
+relationship: has_order MS:1002109 ! lower score better
+relationship: has_value_type xsd:double ! The allowed value-type for this CV term
+
+[Term]
+id: MS:1004047
+name: Sage:discriminant score
+def: "Combined score from linear discriminant analysis, used for FDR (False Discovery Rate) calculation." [PSI:PI]
+subset: core
+is_a: MS:1001143 ! PSM-level search engine specific statistic
+relationship: has_order MS:1002108 ! higher score better
+relationship: has_value_type xsd:double ! The allowed value-type for this CV term
+
+[Term]
+id: MS:1004048
+name: Sage:delta hyperscore next
+def: "Difference between the hyperscore of this candidate and the next best candidate." [PSI:PI]
+subset: core
+is_a: MS:1001143 ! PSM-level search engine specific statistic
+is_a: MS:1004051 ! PSM-level delta score
+relationship: has_order MS:1002108 ! higher score better
+relationship: has_value_type xsd:double ! The allowed value-type for this CV term
+
+[Term]
+id: MS:1004049
+name: Sage:delta hyperscore best
+def: "Difference between the hyperscore of the best candidate (rank=1) and this candidate." [PSI:PI]
+subset: core
+is_a: MS:1001143 ! PSM-level search engine specific statistic
+relationship: has_order MS:1002109 ! lower score better
+relationship: has_value_type xsd:double ! The allowed value-type for this CV term
+
+[Term]
+id: MS:1004050
+name: PSM-level rank
+def: "The rank of this PSM relative to all other PSMs involving this spectrum, based on a specific propery." [PSI:PI]
+subset: core
+is_a: MS:1002347 ! PSM-level identification statistic
+relationship: has_order MS:1002109 ! lower score better
+relationship: has_value_type xsd:positiveInteger ! The allowed value-type for this CV term
+
+[Term]
+id: MS:1004051
+name: PSM-level delta score
+def: "Difference between the score of the best candidate and the next best candidate." [PSI:PI]
+subset: core
+is_a: MS:1002347 ! PSM-level identification statistic
+relationship: has_order MS:1002108 ! higher score better
+relationship: has_value_type xsd:double ! The allowed value-type for this CV term
+
+[Term]
+id: MS:1004052
+name: PSM-level posterior error probability
+def: "Probability that the reported peptide ion is incorrect." [PSI:PI, DOI:10.1021/pr700739d]
+subset: core
+is_a: MS:1002347 ! PSM-level identification statistic
+relationship: has_domain MS:1002305 ! value between 0 and 1 inclusive
+relationship: has_order MS:1002109 ! lower score better
+relationship: has_value_type xsd:double ! The allowed value-type for this CV term
+
+[Term]
+id: MS:1004053
+name: JMod
+synonym: "JMOD" EXACT []
+def: "Software for joint modeling of mass spectra in multiplexed data-independent acquisition proteomics." [PSI:MS, DOI:10.1101/2025.05.22.655512, https://github.com/ParallelSquared/JMod]
+subset: core
+is_a: MS:1001456 ! analysis software
 
 [Term]
 id: MS:4000000
