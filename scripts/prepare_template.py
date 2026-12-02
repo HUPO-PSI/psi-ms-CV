@@ -13,6 +13,7 @@ LEVEL1_HEADERS = [
     "Value Concept",
     "Has Units",
     "Has Order",
+    "From Software",
     "Has reg ex",
     "Has Metric",
     "Has Column",
@@ -38,6 +39,7 @@ LEVEL2_HEADERS = [
     "SC has_value_concept some %  SPLIT=||",
     "SC has_units some %  SPLIT=||",
     "SC has_order some %  SPLIT=||",
+    "SC from_software some %  SPLIT=||",
     "SC has_regexp some %  SPLIT=||",
     "SC has_metric_category some %  SPLIT=||",
     "SC has_column some %  SPLIT=||",
@@ -67,6 +69,7 @@ def build_record(term: fastobo.term.TermFrame | fastobo.typedef.TypedefFrame) ->
         "Value Concept": [],
         "Has Units": [],
         "Has Order": [],
+        "From Software": [],
         "Has reg ex": [],
         "Has Metric": [],
         "Has Column": [],
@@ -121,6 +124,8 @@ def build_record(term: fastobo.term.TermFrame | fastobo.typedef.TypedefFrame) ->
                         record["Has Optional Column"].append(str(tag.term))
                     case "has_order":
                         record["Has Order"].append(str(tag.term))
+                    case "from_software":
+                        record["From Software"].append(str(tag.term))
                     case "has_domain":
                         record["Has Domain"].append(str(tag.term))
                     case _:

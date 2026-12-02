@@ -1,7 +1,7 @@
 format-version: 1.2
-data-version: 4.2.18
-date: 19:11:2026 10:10
-saved-by: Justin Sing
+data-version: 4.2.19
+date: 02:12:2026 22:42
+saved-by: Zuolin Cheng
 default-namespace: MS
 subsetdef: core "Core community curated PSI-MS controlled vocabulary"
 subsetdef: columns "PSI-MS Chromatographic column models (from RepoRT)"
@@ -57,6 +57,11 @@ name: has regexp
 [Typedef]
 id: has_units
 name: has_units
+
+[Typedef]
+id: from_software
+name: from_software
+def: "Relates a software-specific term to the corresponding software." []
 
 [Typedef]
 id: part_of
@@ -22391,6 +22396,7 @@ name: TopMG input parameter
 def: "Search engine input parameters specific to TopMG." [PSI:PI]
 subset: core
 is_a: MS:1001302 ! search engine specific input parameter
+relationship: from_software MS:1002903 ! TopMG
 
 [Term]
 id: MS:1002935
@@ -30293,6 +30299,7 @@ subset: core
 is_a: MS:1001143 ! PSM-level search engine specific statistic
 relationship: has_order MS:1002108 ! higher score better
 relationship: has_value_type xsd:double ! The allowed value-type for this CV term
+relationship: from_software MS:1004007 ! Sage
 
 [Term]
 id: MS:1004048
