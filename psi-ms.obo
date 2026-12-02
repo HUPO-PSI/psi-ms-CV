@@ -60,6 +60,11 @@ id: has_units
 name: has_units
 
 [Typedef]
+id: from_software
+name: from_software
+def: "Relates a software-specific term to the corresponding software." [PSI:MS]
+
+[Typedef]
 id: part_of
 name: part_of
 xref: BFO:0000050
@@ -22392,6 +22397,7 @@ name: TopMG input parameter
 def: "Search engine input parameters specific to TopMG." [PSI:PI]
 subset: core
 is_a: MS:1001302 ! search engine specific input parameter
+relationship: from_software MS:1002903 ! TopMG
 
 [Term]
 id: MS:1002935
@@ -30294,6 +30300,7 @@ subset: core
 is_a: MS:1001143 ! PSM-level search engine specific statistic
 relationship: has_order MS:1002108 ! higher score better
 relationship: has_value_type xsd:double ! The allowed value-type for this CV term
+relationship: from_software MS:1004007 ! Sage
 
 [Term]
 id: MS:1004048
