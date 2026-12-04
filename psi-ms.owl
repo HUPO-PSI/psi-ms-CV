@@ -11,7 +11,7 @@
      xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
      xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#">
     <owl:Ontology rdf:about="http://purl.obolibrary.org/obo/ms.owl">
-        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/ms/4.2.20/ms.owl"/>
+        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/ms/4.2.21/ms.owl"/>
         <oboInOwl:NamespaceIdRule>* MS:$sequence(7,0,9999999)$</oboInOwl:NamespaceIdRule>
         <oboInOwl:NamespaceIdRule>* PEFF:$sequence(7,0,9999999)$</oboInOwl:NamespaceIdRule>
         <oboInOwl:date>28:11:2026 19:31</oboInOwl:date>
@@ -70293,7 +70293,6 @@
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MS_1003213"/>
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MS_1003215"/>
         <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MS_1003216"/>
-        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MS_1003219"/>
         <obo:IAO_0000115>Data independent mass spectrometer acquisition method wherein the full mass range is fragmented. Examples of such an approach include MS^E, AIF, and bbCID.</obo:IAO_0000115>
         <oboInOwl:hasOBONamespace>MS</oboInOwl:hasOBONamespace>
         <oboInOwl:id>MS:1003227</oboInOwl:id>
