@@ -1,7 +1,7 @@
 format-version: 1.2
-data-version: 4.2.19
-date: 23:11:2026 17:15
-saved-by: Joshua Klein
+data-version: 4.2.20
+date: 28:11:2026 19:31
+saved-by: Yasin El Abiead
 default-namespace: MS
 subsetdef: core "Core community curated PSI-MS controlled vocabulary"
 subsetdef: columns "PSI-MS Chromatographic column models (from RepoRT)"
@@ -30356,6 +30356,79 @@ synonym: "JMOD" EXACT []
 def: "Software for joint modeling of mass spectra in multiplexed data-independent acquisition proteomics." [PSI:MS, DOI:10.1101/2025.05.22.655512, https://github.com/ParallelSquared/JMod]
 subset: core
 is_a: MS:1001456 ! analysis software
+
+[Term]
+id: MS:1004058
+name: detection wavelength
+def: "The wavelength at which an absorbance detector records the signal of a chromatogram, such as a single-wavelength UV/Vis trace or a trace extracted from photodiode array spectra." [PSI:MS]
+subset: core
+synonym: "signal wavelength" EXACT []
+is_a: MS:1000808 ! chromatogram attribute
+relationship: has_units UO:0000018 ! nanometer
+relationship: has_value_type xsd:float ! The allowed value-type for this CV term
+
+[Term]
+id: MS:1004059
+name: detection bandwidth
+def: "The width of the wavelength band, centred on the detection wavelength, over which an absorbance detector averages the signal of a chromatogram." [PSI:MS]
+subset: core
+synonym: "signal bandwidth" EXACT []
+is_a: MS:1000808 ! chromatogram attribute
+relationship: has_units UO:0000018 ! nanometer
+relationship: has_value_type xsd:float ! The allowed value-type for this CV term
+
+[Term]
+id: MS:1004060
+name: reference wavelength
+def: "The centre of the wavelength band whose absorbance an absorbance detector subtracts from the signal of a chromatogram, to compensate for baseline drift and refractive index changes. Not given when the detector subtracts no reference." [PSI:MS]
+subset: core
+is_a: MS:1000808 ! chromatogram attribute
+relationship: has_units UO:0000018 ! nanometer
+relationship: has_value_type xsd:float ! The allowed value-type for this CV term
+
+[Term]
+id: MS:1004061
+name: reference bandwidth
+def: "The width of the wavelength band, centred on the reference wavelength, over which an absorbance detector averages the reference signal." [PSI:MS]
+subset: core
+is_a: MS:1000808 ! chromatogram attribute
+relationship: has_units UO:0000018 ! nanometer
+relationship: has_value_type xsd:float ! The allowed value-type for this CV term
+
+[Term]
+id: MS:1004062
+name: excitation wavelength
+def: "The wavelength of the light with which a fluorescence detector excites the analytes, for a chromatogram or for a spectrum that scans the emitted light." [PSI:MS]
+subset: core
+is_a: MS:1000503 ! scan attribute
+is_a: MS:1000808 ! chromatogram attribute
+relationship: has_units UO:0000018 ! nanometer
+relationship: has_value_type xsd:float ! The allowed value-type for this CV term
+
+[Term]
+id: MS:1004063
+name: emission wavelength
+def: "The wavelength at which a fluorescence detector records the emitted light, for a chromatogram or for a spectrum that scans the excitation light." [PSI:MS]
+subset: core
+is_a: MS:1000503 ! scan attribute
+is_a: MS:1000808 ! chromatogram attribute
+relationship: has_units UO:0000018 ! nanometer
+relationship: has_value_type xsd:float ! The allowed value-type for this CV term
+
+[Term]
+id: MS:1004064
+name: UV-Vis absorbance detector
+def: "A detector that measures the absorbance of ultraviolet or visible light at one or a few selected wavelengths, such as a variable or multiple wavelength detector. Unlike a photodiode array detector, it does not record whole spectra." [PSI:MS]
+subset: core
+synonym: "multiple wavelength detector" NARROW []
+synonym: "MWD" NARROW []
+synonym: "tunable UV detector" NARROW []
+synonym: "TUV" NARROW []
+synonym: "UV detector" EXACT []
+synonym: "UV/Vis detector" EXACT []
+synonym: "variable wavelength detector" NARROW []
+synonym: "VWD" NARROW []
+is_a: MS:1000026 ! detector type
 
 [Term]
 id: MS:4000000
