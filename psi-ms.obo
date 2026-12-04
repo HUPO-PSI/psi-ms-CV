@@ -1,5 +1,5 @@
 format-version: 1.2
-data-version: 4.2.20
+data-version: 4.2.21
 date: 28:11:2026 19:31
 saved-by: Yasin El Abiead
 default-namespace: MS
@@ -24720,7 +24720,6 @@ name: data independent acquisition from dissociation of full mass range
 def: "Data independent mass spectrometer acquisition method wherein the full mass range is fragmented. Examples of such an approach include MS^E, AIF, and bbCID." [PSI:MS]
 subset: core
 is_a: MS:1003216 ! dissociation of full mass range
-is_a: MS:1003219 ! ion mobility separation
 is_a: MS:1003215 ! data-independent acquisition
 is_a: MS:1003213 ! mass spectrometry acquisition method
 
