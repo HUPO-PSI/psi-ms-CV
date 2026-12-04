@@ -724,51 +724,58 @@ def build_columns_obo(models, prior=None, allow_shrink=False):
 def report_markdown(models, report):
     """The sync summary, printed to the log and pasted into the sync PR body."""
 
+    def code(text):
+        """A code span that catalog text cannot close: fenced one backtick longer
+        than any run inside it."""
+        fence = "`" * (max(map(len, re.findall("`+", text)), default=0) + 1)
+        pad = " " if text.startswith("`") or text.endswith("`") else ""
+        return f"{fence}{pad}{text}{pad}{fence}"
+
     def key_str(key):
         company, column = key
-        return f"{company} / {column}" if column else f"{company} (vendor)"
+        return code(f"{company} / {column}" if column else f"{company} (vendor)")
 
     def counts(counter):
-        return [f"- `{value}` — {n} row(s)" for value, n in sorted(counter.items())]
+        return [f"- {code(value)} — {n} row(s)" for value, n in sorted(counter.items())]
 
     # (heading, note or None, lines); a section is printed when it has lines.
     sections = [
         (
             "New ids minted",
             None,
-            [f"- `{key_str(k)}` → {i}" for k, i in report["minted"]],
+            [f"- {key_str(k)} → {i}" for k, i in report["minted"]],
         ),
         (
             "Renames (id transferred, proven by the psi_ms_id mirror)",
             None,
             [
-                f"- `{key_str(old)}` → `{key_str(new)}` (keeps {i})"
+                f"- {key_str(old)} → {key_str(new)} (keeps {i})"
                 for old, new, i in report["renames"]
             ],
         ),
         (
             "Names changed (old name kept as a synonym)",
             None,
-            [f"- {i}: `{old}`" for i, old in report["synonyms"]],
+            [f"- {i}: {code(old)}" for i, old in report["synonyms"]],
         ),
         (
             "Retired (left the catalog; term made obsolete, id preserved)",
             "_Policy: columns are annotation targets in perpetuity and should not "
             "leave repo-rt except error additions — before merging, check whether "
             "these upstream deletions should instead be restored in repo-rt._",
-            [f"- `{key_str(k)}` ({i})" for k, i in report["retired"]],
+            [f"- {key_str(k)} ({i})" for k, i in report["retired"]],
         ),
         (
             "Resurrected (returned to the catalog; term un-obsoleted under its "
             "original id)",
             None,
-            [f"- `{key_str(k)}` ({i})" for k, i in report["resurrected"]],
+            [f"- {key_str(k)} ({i})" for k, i in report["resurrected"]],
         ),
         (
             "Within-model value deviations (fix upstream)",
             None,
             [
-                f"- `{key_str(key)}` — {field}={values}"
+                f"- {key_str(key)} — {field}={values}"
                 for key, deviations in report["deviations"]
                 for field, values in deviations.items()
             ],

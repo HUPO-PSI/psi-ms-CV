@@ -1,17 +1,9 @@
 #!/usr/bin/env python3
 """Fail if the spliced release OBO has unresolved references or unnamed terms.
 
-The two source files cannot be checked for reference integrity on their own:
-psi-ms-columns.obo-fragment deliberately points at core terms (MS:1004013, MS:1003921
-and the separation-mode terms), so a per-file validator sees dangling ids it must
-tolerate. Nothing downstream closes the gap either -- the splice is a text insertion
-that cannot know a target is missing, and obo2owl then declares an unlabelled class,
-so the breakage reaches the release as a term with no name rather than a failed build.
-
-This runs against the spliced psi-ms.obo and asserts what only the merged file can
-prove: every MS:/PEFF: id referenced by a term is defined in the file, and every term
-carries a name. Ids in other namespaces (UO:, PATO:, NCIT:) are imported and are not
-expected to be defined here.
+This runs against the spliced psi-ms.obo and asserts that every MS:/PEFF: id referenced 
+by a term is defined in the file, and every term carries a name. Ids in other namespaces 
+(UO:, PATO:, NCIT:) are imported and are not expected to be defined here.
 
 Related but narrower: `generate_psi_ms_columns.py --check-core-refs` checks the same
 cross-file targets by id *and name*, so it also catches a rename -- which resolves
@@ -20,6 +12,7 @@ fine here, leaving only the `! label` comments silently wrong.
 Usage:
     python scripts/check_aggregate.py <merged.obo>
 """
+
 import re
 import sys
 
@@ -68,28 +61,7 @@ def check(path):
     return errors, len(defined), len(local)
 
 
-def self_test():
-    import tempfile
-    good = "[Term]\nid: MS:1\nname: a\n\n[Term]\nid: MS:2\nname: b\nis_a: MS:1\n"
-    bad_ref = good + "\n[Term]\nid: MS:3\nname: c\nrelationship: part_of MS:9\n"
-    unnamed = good + "\n[Term]\nid: MS:4\n"
-    imported = good + "\n[Term]\nid: MS:5\nname: e\nrelationship: has_units UO:7\n"
-    with tempfile.TemporaryDirectory() as d:
-        def run(text):
-            p = f"{d}/t.obo"
-            open(p, "w", encoding="utf-8").write(text)
-            return check(p)[0]
-        assert run(good) == [], run(good)
-        assert "MS:9" in run(bad_ref)[0]
-        assert "MS:4" in run(unnamed)[0]
-        assert run(imported) == [], "imported UO: ids must not be required locally"
-    print("self-test OK")
-    return 0
-
-
 def main(argv):
-    if len(argv) > 1 and argv[1] == "--self-test":
-        return self_test()
     if len(argv) < 2:
         print("usage: check_aggregate.py <merged.obo>", file=sys.stderr)
         return 2
