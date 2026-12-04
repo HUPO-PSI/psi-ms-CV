@@ -11,13 +11,13 @@
      xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
      xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#">
     <owl:Ontology rdf:about="http://purl.obolibrary.org/obo/ms.owl">
-        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/ms/4.2.18/ms.owl"/>
+        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/ms/4.2.20/ms.owl"/>
         <oboInOwl:NamespaceIdRule>* MS:$sequence(7,0,9999999)$</oboInOwl:NamespaceIdRule>
         <oboInOwl:NamespaceIdRule>* PEFF:$sequence(7,0,9999999)$</oboInOwl:NamespaceIdRule>
-        <oboInOwl:date>19:11:2026 10:10</oboInOwl:date>
+        <oboInOwl:date>28:11:2026 19:31</oboInOwl:date>
         <oboInOwl:default-namespace>MS</oboInOwl:default-namespace>
         <oboInOwl:hasOBOFormatVersion>1.2</oboInOwl:hasOBOFormatVersion>
-        <oboInOwl:saved-by>Justin Sing</oboInOwl:saved-by>
+        <oboInOwl:saved-by>Yasin El Abiead</oboInOwl:saved-by>
         <rdfs:comment>For any queries contact psidev-ms-vocab@lists.sourceforge.net</rdfs:comment>
         <rdfs:comment>GENERATED FILE, do not edit. This release is built by scripts/build_release_obo.py from psi-ms-core.obo and psi-ms-columns.obo-fragment. Edit psi-ms-core.obo instead.</rdfs:comment>
         <rdfs:comment>The chromatographic column models (MS:5000000-MS:5999999) are derived from the RepoRT column database, https://github.com/michaelwitting/RepoRT. See Kretschmer F, Harrieder EM, Hoffmann MA, Boecker S, Witting M. RepoRT: a comprehensive repository for small molecule retention times. Nat Methods. 2024;21(2):153-155. PMID:38191934, doi:10.1038/s41592-023-02143-z</rdfs:comment>
@@ -82486,6 +82486,26 @@
     
 
 
+    <!-- http://purl.obolibrary.org/obo/MS_1003827 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MS_1003827">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MS_1000833"/>
+        <obo:IAO_0000115>Application of MALDI matrix to the sample by sublimation, in which solid matrix is heated under vacuum and deposited on the sample surface as a fine, solvent-free layer.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>matrix sublimation</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasOBONamespace>MS</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MS:1003827</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/ms#core"/>
+        <rdfs:label>sublimation MALDI matrix preparation</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/MS_1003827"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>Application of MALDI matrix to the sample by sublimation, in which solid matrix is heated under vacuum and deposited on the sample surface as a fine, solvent-free layer.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PSI:MS</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
     <!-- http://purl.obolibrary.org/obo/MS_1003870 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/MS_1003870">
@@ -85671,6 +85691,223 @@
         <oboInOwl:hasDbXref>DOI:10.1101/2025.05.22.655512</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>PSI:MS</oboInOwl:hasDbXref>
         <oboInOwl:hasDbXref>https://github.com/ParallelSquared/JMod</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MS_1004058 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MS_1004058">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MS_1000808"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ms#has_units"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/UO_0000018"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ms#has_value_type"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>The wavelength at which an absorbance detector records the signal of a chromatogram, such as a single-wavelength UV/Vis trace or a trace extracted from photodiode array spectra.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>signal wavelength</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasOBONamespace>MS</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MS:1004058</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/ms#core"/>
+        <rdfs:label>detection wavelength</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/MS_1004058"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>The wavelength at which an absorbance detector records the signal of a chromatogram, such as a single-wavelength UV/Vis trace or a trace extracted from photodiode array spectra.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PSI:MS</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MS_1004059 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MS_1004059">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MS_1000808"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ms#has_units"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/UO_0000018"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ms#has_value_type"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>The width of the wavelength band, centred on the detection wavelength, over which an absorbance detector averages the signal of a chromatogram.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>signal bandwidth</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasOBONamespace>MS</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MS:1004059</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/ms#core"/>
+        <rdfs:label>detection bandwidth</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/MS_1004059"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>The width of the wavelength band, centred on the detection wavelength, over which an absorbance detector averages the signal of a chromatogram.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PSI:MS</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MS_1004060 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MS_1004060">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MS_1000808"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ms#has_units"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/UO_0000018"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ms#has_value_type"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>The centre of the wavelength band whose absorbance an absorbance detector subtracts from the signal of a chromatogram, to compensate for baseline drift and refractive index changes. Not given when the detector subtracts no reference.</obo:IAO_0000115>
+        <oboInOwl:hasOBONamespace>MS</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MS:1004060</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/ms#core"/>
+        <rdfs:label>reference wavelength</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/MS_1004060"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>The centre of the wavelength band whose absorbance an absorbance detector subtracts from the signal of a chromatogram, to compensate for baseline drift and refractive index changes. Not given when the detector subtracts no reference.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PSI:MS</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MS_1004061 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MS_1004061">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MS_1000808"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ms#has_units"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/UO_0000018"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ms#has_value_type"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>The width of the wavelength band, centred on the reference wavelength, over which an absorbance detector averages the reference signal.</obo:IAO_0000115>
+        <oboInOwl:hasOBONamespace>MS</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MS:1004061</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/ms#core"/>
+        <rdfs:label>reference bandwidth</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/MS_1004061"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>The width of the wavelength band, centred on the reference wavelength, over which an absorbance detector averages the reference signal.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PSI:MS</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MS_1004062 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MS_1004062">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MS_1000503"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MS_1000808"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ms#has_units"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/UO_0000018"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ms#has_value_type"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>The wavelength of the light with which a fluorescence detector excites the analytes, for a chromatogram or for a spectrum that scans the emitted light.</obo:IAO_0000115>
+        <oboInOwl:hasOBONamespace>MS</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MS:1004062</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/ms#core"/>
+        <rdfs:label>excitation wavelength</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/MS_1004062"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>The wavelength of the light with which a fluorescence detector excites the analytes, for a chromatogram or for a spectrum that scans the emitted light.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PSI:MS</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MS_1004063 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MS_1004063">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MS_1000503"/>
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MS_1000808"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ms#has_units"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/UO_0000018"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ms#has_value_type"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#float"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>The wavelength at which a fluorescence detector records the emitted light, for a chromatogram or for a spectrum that scans the excitation light.</obo:IAO_0000115>
+        <oboInOwl:hasOBONamespace>MS</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MS:1004063</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/ms#core"/>
+        <rdfs:label>emission wavelength</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/MS_1004063"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>The wavelength at which a fluorescence detector records the emitted light, for a chromatogram or for a spectrum that scans the excitation light.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PSI:MS</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MS_1004064 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MS_1004064">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MS_1000026"/>
+        <obo:IAO_0000115>A detector that measures the absorbance of ultraviolet or visible light at one or a few selected wavelengths, such as a variable or multiple wavelength detector. Unlike a photodiode array detector, it does not record whole spectra.</obo:IAO_0000115>
+        <oboInOwl:hasExactSynonym>UV detector</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasExactSynonym>UV/Vis detector</oboInOwl:hasExactSynonym>
+        <oboInOwl:hasNarrowSynonym>MWD</oboInOwl:hasNarrowSynonym>
+        <oboInOwl:hasNarrowSynonym>TUV</oboInOwl:hasNarrowSynonym>
+        <oboInOwl:hasNarrowSynonym>VWD</oboInOwl:hasNarrowSynonym>
+        <oboInOwl:hasNarrowSynonym>multiple wavelength detector</oboInOwl:hasNarrowSynonym>
+        <oboInOwl:hasNarrowSynonym>tunable UV detector</oboInOwl:hasNarrowSynonym>
+        <oboInOwl:hasNarrowSynonym>variable wavelength detector</oboInOwl:hasNarrowSynonym>
+        <oboInOwl:hasOBONamespace>MS</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MS:1004064</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/ms#core"/>
+        <rdfs:label>UV-Vis absorbance detector</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/MS_1004064"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A detector that measures the absorbance of ultraviolet or visible light at one or a few selected wavelengths, such as a variable or multiple wavelength detector. Unlike a photodiode array detector, it does not record whole spectra.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PSI:MS</oboInOwl:hasDbXref>
     </owl:Axiom>
     
 
