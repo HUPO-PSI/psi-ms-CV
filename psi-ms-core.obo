@@ -1,7 +1,7 @@
 format-version: 1.2
-data-version: 4.2.21
-date: 28:11:2026 19:31
-saved-by: Yasin El Abiead
+data-version: 4.2.22
+date: 8:12:2026 13:00
+saved-by: Douwe Schulte
 default-namespace: MS
 subsetdef: core "Core community curated PSI-MS controlled vocabulary"
 subsetdef: columns "PSI-MS Chromatographic column models (from RepoRT)"
@@ -30428,6 +30428,55 @@ synonym: "UV/Vis detector" EXACT []
 synonym: "variable wavelength detector" NARROW []
 synonym: "VWD" NARROW []
 is_a: MS:1000026 ! detector type
+
+[Term]
+id: MS:1004065
+name: TSARseqNovo
+def: "TSARseqNovo is a transformer-based semi-autoregressive framework for high-speed and accurate de novo peptide sequencing." [PSI:MS, DOI:10.1038/s42003-025-07584-0, https://github.com/qiyueliuhuo8/TSARseqNovo]
+subset: core
+is_a: MS:1001456 ! analysis software
+
+[Term]
+id: MS:1004066
+name: borgonovo
+def: "Borgonovo run a de novo peptide sequencing model twice, the second time it uses reference-free consensus to inform the de novo sequences for more robust results." [PSI:MS, DOI:10.64898/2026.08.13.744110, https://github.com/statisticalbiotechnology/borgonovo]
+subset: core
+is_a: MS:1001456 ! analysis software
+
+[Term]
+id: MS:1004067
+name: PowerNovo2
+def: "PowerNovo2 a non-autoregressive generative flow-based de novo peptide sequencer." [PSI:MS, DOI:10.1371/journal.pcbi.1014298, https://github.com/protdb/PowerNovo2]
+subset: core
+is_a: MS:1001456 ! analysis software
+
+[Term]
+id: MS:1004068
+name: RNovA
+def: "RNovA is a rotary positional embedding-enhanced de novo peptide sequencer." [PSI:MS, DOI:10.1038/s41587-026-03116-1, https://github.com/zqq66/RNovA]
+subset: core
+is_a: MS:1001456 ! analysis software
+
+[Term]
+id: MS:1004069
+name: ScopeNovo
+def: "ScopeNovo is a spectral-library-aware reranking for non-autoregressive de novo peptide sequencing." [PSI:MS, DOI:10.1093/bioinformatics/btag755, https://github.com/SoSongzhi/ScopeNovo]
+subset: core
+is_a: MS:1001456 ! analysis software
+
+[Term]
+id: MS:1004069
+name: ModaNovo
+def: "Modanovo is a de novo peptide sequencing tool for post-translationally modified (PTM) peptides, built on top of Casanovo (v4.0.0)." [PSI:MS, DOI:10.1016/j.mcpro.2025.101501, https://github.com/gagneurlab/Modanovo]
+subset: core
+is_a: MS:1001456 ! analysis software
+
+[Term]
+id: MS:1004070
+name: DiNovo
+def: "DiNovo is a software tool for automated, amino-acid–resolution de novo peptide sequencing based on NeuCode labeling." [PSI:MS, DOI:10.1038/s41467-026-70224-6, https://github.com/YanFuGroup/DiNovo]
+subset: core
+is_a: MS:1001456 ! analysis software
 
 [Term]
 id: MS:4000000
