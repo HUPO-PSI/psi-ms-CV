@@ -2089,9 +2089,8 @@ id: MS:1000232
 name: peak intensity
 def: "OBSOLETE The height or area of a peak in a mass spectrum." [PSI:MS]
 subset: core
-comment: This term was made obsolete because it was replaced by base peak intensity (MS:1000505).
 is_obsolete: true
-consider: MS:1000505 ! base peak intensity
+replaced_by: MS:1000042 ! peak intensity
 
 [Term]
 id: MS:1000233
