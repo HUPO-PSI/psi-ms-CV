@@ -1,6 +1,6 @@
 format-version: 1.2
 data-version: 4.2.22
-date: 8:12:2026 13:00
+date: 08:12:2026 13:00
 saved-by: Douwe Schulte
 default-namespace: MS
 subsetdef: core "Core community curated PSI-MS controlled vocabulary"
@@ -30465,14 +30465,14 @@ subset: core
 is_a: MS:1001456 ! analysis software
 
 [Term]
-id: MS:1004069
+id: MS:1004070
 name: ModaNovo
 def: "Modanovo is a de novo peptide sequencing tool for post-translationally modified (PTM) peptides, built on top of Casanovo (v4.0.0)." [PSI:MS, DOI:10.1016/j.mcpro.2025.101501, https://github.com/gagneurlab/Modanovo]
 subset: core
 is_a: MS:1001456 ! analysis software
 
 [Term]
-id: MS:1004070
+id: MS:1004071
 name: DiNovo
 def: "DiNovo is a software tool for automated, amino-acid–resolution de novo peptide sequencing based on NeuCode labeling." [PSI:MS, DOI:10.1038/s41467-026-70224-6, https://github.com/YanFuGroup/DiNovo]
 subset: core
