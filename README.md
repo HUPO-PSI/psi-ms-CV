@@ -16,6 +16,11 @@ The vocabulary is maintained as two source files and released as two generated o
 
 > The [robot.jar tool](https://github.com/ontodev/robot/) is used to convert from obo format to owl. 
 
+### Machine-readable replacements
+
+Obsolete terms use OBO `replaced_by: MS:...` clauses for explicit replacement
+targets and `consider: MS:...` for alternative or qualified suggestions.
+
 ### Requesting a new term
 
 Anyone can request a new term be added to the controlled vocabulary by opening an issue or a pull
@@ -44,4 +49,3 @@ saved-by: Eric Deutsch
 When you use psi-ms.obo, please cite the following publication:
 
 >Mayer G, Montecchi-Palazzi L, Ovelleiro D, Jones AR, Binz PA, Deutsch EW, Chambers M, Kallhardt M, Levander F, Shofstahl J, Orchard S, Vizcaíno JA, Hermjakob H, Stephan C, Meyer HE, Eisenacher M; HUPO-PSI Group. The HUPO proteomics standards initiative- mass spectrometry controlled vocabulary. Database (Oxford). 2013 Mar 12;2013:bat009. doi: 10.1093/database/bat009. Print 2013.  [pdf](http://database.oxfordjournals.org/content/2013/bat009.full.pdf+html)
-
