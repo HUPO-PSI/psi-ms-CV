@@ -1,7 +1,7 @@
 format-version: 1.2
-data-version: 4.2.23
-date: 05:12:2026 12:33
-saved-by: Yasin El Abiead
+data-version: 4.2.24
+date: 11:12:2026 12:33
+saved-by: Joshua Klein
 default-namespace: MS
 subsetdef: core "Core community curated PSI-MS controlled vocabulary"
 subsetdef: columns "PSI-MS Chromatographic column models (from RepoRT)"
@@ -29193,6 +29193,27 @@ def: "A list of xsd:double." []
 subset: core
 is_a: MS:1002710 ! list of type
 relationship: has_value_type xsd:double ! The allowed value-type for this CV term
+
+[Term]
+id: MS:1003814
+name: ion mobility scan range native identifier format
+def: "A native identifier format that defines an inclusive range of ion mobility scans within a single frame or cycle. Each ion mobility scan's mass spectrum is combined in some way, e.g. into an m/z by ion mobility by intensity cube." [PSI:MS]
+subset: core
+is_a: MS:1000767 ! native spectrum identifier format
+
+[Term]
+id: MS:1003815
+name: Bruker TDF scan range nativeID format
+def: "Native format defined by merged=xsd:nonNegativeInteger frame=xsd:nonNegativeInteger startScan=xsd:nonNegativeInteger endScan=xsd:nonNegativeInteger." [PSI:MS]
+subset: core
+is_a: MS:1003814 ! ion mobility scan range native identifier format
+
+[Term]
+id: MS:1003816
+name: Waters scan range nativeID format
+def: "Native format defined by merged=xsd:positiveInteger function=xsd:positiveInteger block=xsd:nonNegativeInteger scans=xsd:nonNegativeInteger-xsd:nonNegativeInteger." [PSI:MS]
+subset: core
+is_a: MS:1003814 ! ion mobility scan range native identifier format
 
 [Term]
 id: MS:1003820
