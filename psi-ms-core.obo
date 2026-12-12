@@ -29197,7 +29197,7 @@ relationship: has_value_type xsd:double ! The allowed value-type for this CV ter
 [Term]
 id: MS:1003814
 name: ion mobility scan range native identifier format
-def: "A native identifier format that defines a range of ion mobility scans within a single frame or cycle. Each ion mobility scan's mass spectrum is combined in some way, e.g. into an m/z by ion mobility by intensity cube." [PSI:MS]
+def: "A native identifier format that defines an inclusive range of ion mobility scans within a single frame or cycle. Each ion mobility scan's mass spectrum is combined in some way, e.g. into an m/z by ion mobility by intensity cube." [PSI:MS]
 subset: core
 is_a: MS:1000767 ! native spectrum identifier format
 
