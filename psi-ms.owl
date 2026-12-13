@@ -11,13 +11,13 @@
      xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
      xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#">
     <owl:Ontology rdf:about="http://purl.obolibrary.org/obo/ms.owl">
-        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/ms/4.2.23/ms.owl"/>
+        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/ms/4.2.24/ms.owl"/>
         <oboInOwl:NamespaceIdRule>* MS:$sequence(7,0,9999999)$</oboInOwl:NamespaceIdRule>
         <oboInOwl:NamespaceIdRule>* PEFF:$sequence(7,0,9999999)$</oboInOwl:NamespaceIdRule>
-        <oboInOwl:date>05:12:2026 12:33</oboInOwl:date>
+        <oboInOwl:date>08:12:2026 13:00</oboInOwl:date>
         <oboInOwl:default-namespace>MS</oboInOwl:default-namespace>
         <oboInOwl:hasOBOFormatVersion>1.2</oboInOwl:hasOBOFormatVersion>
-        <oboInOwl:saved-by>Yasin El Abiead</oboInOwl:saved-by>
+        <oboInOwl:saved-by>Douwe Schulte</oboInOwl:saved-by>
         <rdfs:comment>For any queries contact psidev-ms-vocab@lists.sourceforge.net</rdfs:comment>
         <rdfs:comment>GENERATED FILE, do not edit. This release is built by scripts/build_release_obo.py from psi-ms-core.obo and psi-ms-columns.obo-fragment. Edit psi-ms-core.obo instead.</rdfs:comment>
         <rdfs:comment>The chromatographic column models (MS:5000000-MS:5999999) are derived from the RepoRT column database, https://github.com/michaelwitting/RepoRT. See Kretschmer F, Harrieder EM, Hoffmann MA, Boecker S, Witting M. RepoRT: a comprehensive repository for small molecule retention times. Nat Methods. 2024;21(2):153-155. PMID:38191934, doi:10.1038/s41592-023-02143-z</rdfs:comment>
@@ -86012,6 +86012,153 @@
         <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
         <owl:annotatedTarget>A detector that measures the absorbance of ultraviolet or visible light at one or a few selected wavelengths, such as a variable or multiple wavelength detector. Unlike a photodiode array detector, it does not record whole spectra.</owl:annotatedTarget>
         <oboInOwl:hasDbXref>PSI:MS</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MS_1004065 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MS_1004065">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MS_1001456"/>
+        <obo:IAO_0000115>TSARseqNovo is a transformer-based semi-autoregressive framework for high-speed and accurate de novo peptide sequencing.</obo:IAO_0000115>
+        <oboInOwl:hasOBONamespace>MS</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MS:1004065</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/ms#core"/>
+        <rdfs:label>TSARseqNovo</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/MS_1004065"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>TSARseqNovo is a transformer-based semi-autoregressive framework for high-speed and accurate de novo peptide sequencing.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>DOI:10.1038/s42003-025-07584-0</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>PSI:MS</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>https://github.com/qiyueliuhuo8/TSARseqNovo</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MS_1004066 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MS_1004066">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MS_1001456"/>
+        <obo:IAO_0000115>Borgonovo run a de novo peptide sequencing model twice, the second time it uses reference-free consensus to inform the de novo sequences for more robust results.</obo:IAO_0000115>
+        <oboInOwl:hasOBONamespace>MS</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MS:1004066</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/ms#core"/>
+        <rdfs:label>borgonovo</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/MS_1004066"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>Borgonovo run a de novo peptide sequencing model twice, the second time it uses reference-free consensus to inform the de novo sequences for more robust results.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>DOI:10.64898/2026.08.13.744110</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>PSI:MS</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>https://github.com/statisticalbiotechnology/borgonovo</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MS_1004067 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MS_1004067">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MS_1001456"/>
+        <obo:IAO_0000115>PowerNovo2 a non-autoregressive generative flow-based de novo peptide sequencer.</obo:IAO_0000115>
+        <oboInOwl:hasOBONamespace>MS</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MS:1004067</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/ms#core"/>
+        <rdfs:label>PowerNovo2</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/MS_1004067"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>PowerNovo2 a non-autoregressive generative flow-based de novo peptide sequencer.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>DOI:10.1371/journal.pcbi.1014298</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>PSI:MS</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>https://github.com/protdb/PowerNovo2</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MS_1004068 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MS_1004068">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MS_1001456"/>
+        <obo:IAO_0000115>RNovA is a rotary positional embedding-enhanced de novo peptide sequencer.</obo:IAO_0000115>
+        <oboInOwl:hasOBONamespace>MS</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MS:1004068</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/ms#core"/>
+        <rdfs:label>RNovA</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/MS_1004068"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>RNovA is a rotary positional embedding-enhanced de novo peptide sequencer.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>DOI:10.1038/s41587-026-03116-1</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>PSI:MS</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>https://github.com/zqq66/RNovA</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MS_1004069 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MS_1004069">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MS_1001456"/>
+        <obo:IAO_0000115>ScopeNovo is a spectral-library-aware reranking for non-autoregressive de novo peptide sequencing.</obo:IAO_0000115>
+        <oboInOwl:hasOBONamespace>MS</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MS:1004069</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/ms#core"/>
+        <rdfs:label>ScopeNovo</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/MS_1004069"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>ScopeNovo is a spectral-library-aware reranking for non-autoregressive de novo peptide sequencing.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>DOI:10.1093/bioinformatics/btag755</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>PSI:MS</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>https://github.com/SoSongzhi/ScopeNovo</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MS_1004070 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MS_1004070">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MS_1001456"/>
+        <obo:IAO_0000115>Modanovo is a de novo peptide sequencing tool for post-translationally modified (PTM) peptides, built on top of Casanovo (v4.0.0).</obo:IAO_0000115>
+        <oboInOwl:hasOBONamespace>MS</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MS:1004070</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/ms#core"/>
+        <rdfs:label>ModaNovo</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/MS_1004070"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>Modanovo is a de novo peptide sequencing tool for post-translationally modified (PTM) peptides, built on top of Casanovo (v4.0.0).</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>DOI:10.1016/j.mcpro.2025.101501</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>PSI:MS</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>https://github.com/gagneurlab/Modanovo</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MS_1004071 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MS_1004071">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MS_1001456"/>
+        <obo:IAO_0000115>DiNovo is a software tool for automated, amino-acid–resolution de novo peptide sequencing based on NeuCode labeling.</obo:IAO_0000115>
+        <oboInOwl:hasOBONamespace>MS</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MS:1004071</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/ms#core"/>
+        <rdfs:label>DiNovo</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/MS_1004071"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>DiNovo is a software tool for automated, amino-acid–resolution de novo peptide sequencing based on NeuCode labeling.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>DOI:10.1038/s41467-026-70224-6</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>PSI:MS</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>https://github.com/YanFuGroup/DiNovo</oboInOwl:hasDbXref>
     </owl:Axiom>
     
 
