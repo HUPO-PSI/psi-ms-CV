@@ -42,6 +42,11 @@ jobs:
         python scripts/check_sorted.py /tmp/psi-ms.obo
         python scripts/check_subsets.py psi-ms-core.obo
         python scripts/check_subsets.py /tmp/psi-ms.obo
+    - name: Check the column fragment against core and its id mapping
+      run: |
+        python scripts/chrom_columns/generate_psi_ms_columns.py --check-core-refs
+        python scripts/chrom_columns/generate_psi_ms_columns.py --check-state
+        python scripts/check_aggregate.py /tmp/psi-ms.obo
 
     # psi-ms.obo is generated: only the release bot's own PR may change it (#561).
     - name: psi-ms.obo may only be changed by the release bot
