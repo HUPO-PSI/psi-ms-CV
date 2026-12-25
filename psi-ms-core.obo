@@ -30523,7 +30523,7 @@ is_a: MS:1001456 ! analysis software
 
 [Term]
 id: MS:1004072
-name: voltage trace
+name: voltage time series
 def: "Representation of an electric potential of the instrument versus time, such as a spray, capillary, emitter or lens voltage." [PSI:MS]
 subset: core
 is_a: MS:1000626 ! chromatogram type
@@ -30541,7 +30541,7 @@ relationship: has_units UO:0000248 ! kilovolt
 
 [Term]
 id: MS:1004074
-name: electric current trace
+name: electric current time series
 def: "Representation of an electric current of the instrument versus time, such as a spray, corona discharge or filament emission current." [PSI:MS]
 subset: core
 is_a: MS:1000626 ! chromatogram type
