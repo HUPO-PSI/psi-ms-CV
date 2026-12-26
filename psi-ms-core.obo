@@ -1,7 +1,7 @@
 format-version: 1.2
-data-version: 4.2.24
-date: 08:12:2026 13:00
-saved-by: Douwe Schulte
+data-version: 4.2.25
+date: 26:12:2026 11:09
+saved-by: Rom Jan
 default-namespace: MS
 subsetdef: core "Core community curated PSI-MS controlled vocabulary"
 subsetdef: columns "PSI-MS Chromatographic column models (from RepoRT)"
@@ -30520,6 +30520,14 @@ name: DiNovo
 def: "DiNovo is a software tool for automated, amino-acid–resolution de novo peptide sequencing based on NeuCode labeling." [PSI:MS, DOI:10.1038/s41467-026-70224-6, https://github.com/YanFuGroup/DiNovo]
 subset: core
 is_a: MS:1001456 ! analysis software
+
+[Term]
+id: MS:1004080
+name: protein category
+def: "The class of biological sequence that a protein database entry represents, independent of its target or decoy status; for example a canonical reference protein, a non-canonical or unannotated open reading frame product, a contaminant, or an entrapment sequence." [PSI:MS]
+subset: core
+is_a: MS:1000884 ! protein attribute
+relationship: has_value_type xsd:string ! The allowed value-type for this CV term
 
 [Term]
 id: MS:4000000
