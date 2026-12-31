@@ -11,13 +11,13 @@
      xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
      xmlns:oboInOwl="http://www.geneontology.org/formats/oboInOwl#">
     <owl:Ontology rdf:about="http://purl.obolibrary.org/obo/ms.owl">
-        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/ms/4.2.24/ms.owl"/>
+        <owl:versionIRI rdf:resource="http://purl.obolibrary.org/obo/ms/4.2.25/ms.owl"/>
         <oboInOwl:NamespaceIdRule>* MS:$sequence(7,0,9999999)$</oboInOwl:NamespaceIdRule>
         <oboInOwl:NamespaceIdRule>* PEFF:$sequence(7,0,9999999)$</oboInOwl:NamespaceIdRule>
-        <oboInOwl:date>08:12:2026 13:00</oboInOwl:date>
+        <oboInOwl:date>25:12:2026 13:18</oboInOwl:date>
         <oboInOwl:default-namespace>MS</oboInOwl:default-namespace>
         <oboInOwl:hasOBOFormatVersion>1.2</oboInOwl:hasOBOFormatVersion>
-        <oboInOwl:saved-by>Douwe Schulte</oboInOwl:saved-by>
+        <oboInOwl:saved-by>Yasin El Abiead</oboInOwl:saved-by>
         <rdfs:comment>For any queries contact psidev-ms-vocab@lists.sourceforge.net</rdfs:comment>
         <rdfs:comment>GENERATED FILE, do not edit. This release is built by scripts/build_release_obo.py from psi-ms-core.obo and psi-ms-columns.obo-fragment. Edit psi-ms-core.obo instead.</rdfs:comment>
         <rdfs:comment>The chromatographic column models (MS:5000000-MS:5999999) are derived from the RepoRT column database, https://github.com/michaelwitting/RepoRT. See Kretschmer F, Harrieder EM, Hoffmann MA, Boecker S, Witting M. RepoRT: a comprehensive repository for small molecule retention times. Nat Methods. 2024;21(2):153-155. PMID:38191934, doi:10.1038/s41592-023-02143-z</rdfs:comment>
@@ -86163,6 +86163,244 @@
     
 
 
+    <!-- http://purl.obolibrary.org/obo/MS_1004072 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MS_1004072">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MS_1000626"/>
+        <obo:IAO_0000115>Representation of an electric potential of the instrument versus time, such as a spray, capillary, emitter or lens voltage.</obo:IAO_0000115>
+        <oboInOwl:hasOBONamespace>MS</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MS:1004072</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/ms#core"/>
+        <rdfs:label>voltage time series</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/MS_1004072"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>Representation of an electric potential of the instrument versus time, such as a spray, capillary, emitter or lens voltage.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PSI:MS</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MS_1004073 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MS_1004073">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MS_1000513"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ms#has_units"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/UO_0000218"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ms#has_units"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/UO_0000248"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>A data array of electric potential measurements.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref>binary-data-type:MS:1000521</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>binary-data-type:MS:1000523</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>MS</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MS:1004073</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/ms#core"/>
+        <rdfs:label>voltage array</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/MS_1004073"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A data array of electric potential measurements.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PSI:MS</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/MS_1004073"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasDbXref"/>
+        <owl:annotatedTarget>binary-data-type:MS:1000521</owl:annotatedTarget>
+        <rdfs:label>32-bit float</rdfs:label>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/MS_1004073"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasDbXref"/>
+        <owl:annotatedTarget>binary-data-type:MS:1000523</owl:annotatedTarget>
+        <rdfs:label>64-bit float</rdfs:label>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MS_1004074 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MS_1004074">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MS_1000626"/>
+        <obo:IAO_0000115>Representation of an electric current of the instrument versus time, such as a spray, corona discharge or filament emission current.</obo:IAO_0000115>
+        <oboInOwl:hasOBONamespace>MS</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MS:1004074</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/ms#core"/>
+        <rdfs:label>electric current time series</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/MS_1004074"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>Representation of an electric current of the instrument versus time, such as a spray, corona discharge or filament emission current.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PSI:MS</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MS_1004075 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MS_1004075">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MS_1000513"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ms#has_units"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/UO_0000011"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ms#has_units"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/UO_0000037"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ms#has_units"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/UO_0000038"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>A data array of electric current measurements.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref>binary-data-type:MS:1000521</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>binary-data-type:MS:1000523</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>MS</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MS:1004075</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/ms#core"/>
+        <rdfs:label>electric current array</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/MS_1004075"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A data array of electric current measurements.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PSI:MS</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/MS_1004075"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasDbXref"/>
+        <owl:annotatedTarget>binary-data-type:MS:1000521</owl:annotatedTarget>
+        <rdfs:label>32-bit float</rdfs:label>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/MS_1004075"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasDbXref"/>
+        <owl:annotatedTarget>binary-data-type:MS:1000523</owl:annotatedTarget>
+        <rdfs:label>64-bit float</rdfs:label>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MS_1004076 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MS_1004076">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MS_1000626"/>
+        <obo:IAO_0000115>Representation of the solvent gradient versus time, as the percentage of the pump flow delivered by one solvent channel (such as %B), whatever solvent the channel holds.</obo:IAO_0000115>
+        <oboInOwl:hasOBONamespace>MS</oboInOwl:hasOBONamespace>
+        <oboInOwl:hasRelatedSynonym>gradient chromatogram</oboInOwl:hasRelatedSynonym>
+        <oboInOwl:id>MS:1004076</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/ms#core"/>
+        <rdfs:label>solvent gradient chromatogram</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/MS_1004076"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>Representation of the solvent gradient versus time, as the percentage of the pump flow delivered by one solvent channel (such as %B), whatever solvent the channel holds.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PSI:MS</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MS_1004077 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MS_1004077">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MS_1000513"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://purl.obolibrary.org/obo/ms#has_units"/>
+                <owl:someValuesFrom rdf:resource="http://purl.obolibrary.org/obo/UO_0000187"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <obo:IAO_0000115>A data array of solvent gradient values, each the percentage of the pump flow delivered by one solvent channel (such as %B).</obo:IAO_0000115>
+        <oboInOwl:hasDbXref>binary-data-type:MS:1000521</oboInOwl:hasDbXref>
+        <oboInOwl:hasDbXref>binary-data-type:MS:1000523</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>MS</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MS:1004077</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/ms#core"/>
+        <rdfs:label>solvent gradient array</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/MS_1004077"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A data array of solvent gradient values, each the percentage of the pump flow delivered by one solvent channel (such as %B).</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PSI:MS</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/MS_1004077"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasDbXref"/>
+        <owl:annotatedTarget>binary-data-type:MS:1000521</owl:annotatedTarget>
+        <rdfs:label>32-bit float</rdfs:label>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/MS_1004077"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasDbXref"/>
+        <owl:annotatedTarget>binary-data-type:MS:1000523</owl:annotatedTarget>
+        <rdfs:label>64-bit float</rdfs:label>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MS_1004078 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MS_1004078">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MS_1000626"/>
+        <obo:IAO_0000115>Representation of the signal of a chromatography detector other than a mass spectrometer or an electromagnetic radiation detector versus time, such as a charged aerosol, refractive index or conductivity detector, or an analog input that records an external detector.</obo:IAO_0000115>
+        <oboInOwl:hasOBONamespace>MS</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MS:1004078</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/ms#core"/>
+        <rdfs:label>detector signal chromatogram</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/MS_1004078"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>Representation of the signal of a chromatography detector other than a mass spectrometer or an electromagnetic radiation detector versus time, such as a charged aerosol, refractive index or conductivity detector, or an analog input that records an external detector.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PSI:MS</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/MS_1004079 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/MS_1004079">
+        <rdfs:subClassOf rdf:resource="http://purl.obolibrary.org/obo/MS_1000513"/>
+        <obo:IAO_0000115>A data array of the per-peak flags of Thermo Fisher Scientific acquisition software, each value the sum of the bit values of the flags set on the peak (0 for none), as in the PeakOptions flags of Thermo&apos;s RawFileReader library: 1 saturated (the peak reached the limit of the detector or digitizer), 2 fragmented, 4 merged (formed by merging several peaks into one), 8 exception (an artefact rather than an ion, such as a Fourier transform side lobe or harmonic), 16 reference (a lock mass or internal calibrant), 32 modified.</obo:IAO_0000115>
+        <oboInOwl:hasDbXref>binary-data-type:MS:1000519</oboInOwl:hasDbXref>
+        <oboInOwl:hasOBONamespace>MS</oboInOwl:hasOBONamespace>
+        <oboInOwl:id>MS:1004079</oboInOwl:id>
+        <oboInOwl:inSubset rdf:resource="http://purl.obolibrary.org/obo/ms#core"/>
+        <rdfs:label>Thermo peak flags array</rdfs:label>
+    </owl:Class>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/MS_1004079"/>
+        <owl:annotatedProperty rdf:resource="http://purl.obolibrary.org/obo/IAO_0000115"/>
+        <owl:annotatedTarget>A data array of the per-peak flags of Thermo Fisher Scientific acquisition software, each value the sum of the bit values of the flags set on the peak (0 for none), as in the PeakOptions flags of Thermo&apos;s RawFileReader library: 1 saturated (the peak reached the limit of the detector or digitizer), 2 fragmented, 4 merged (formed by merging several peaks into one), 8 exception (an artefact rather than an ion, such as a Fourier transform side lobe or harmonic), 16 reference (a lock mass or internal calibrant), 32 modified.</owl:annotatedTarget>
+        <oboInOwl:hasDbXref>PSI:MS</oboInOwl:hasDbXref>
+    </owl:Axiom>
+    <owl:Axiom>
+        <owl:annotatedSource rdf:resource="http://purl.obolibrary.org/obo/MS_1004079"/>
+        <owl:annotatedProperty rdf:resource="http://www.geneontology.org/formats/oboInOwl#hasDbXref"/>
+        <owl:annotatedTarget>binary-data-type:MS:1000519</owl:annotatedTarget>
+        <rdfs:label>32-bit integer</rdfs:label>
+    </owl:Axiom>
+    
+
+
     <!-- http://purl.obolibrary.org/obo/MS_4000000 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/MS_4000000">
@@ -144098,6 +144336,12 @@
     
 
 
+    <!-- http://purl.obolibrary.org/obo/UO_0000011 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/UO_0000011"/>
+    
+
+
     <!-- http://purl.obolibrary.org/obo/UO_0000012 -->
 
     <owl:Class rdf:about="http://purl.obolibrary.org/obo/UO_0000012">
@@ -144298,6 +144542,18 @@
         <owl:annotatedTarget>A time unit which is equal to 60 seconds.</owl:annotatedTarget>
         <oboInOwl:hasDbXref>Wikipedia:Wikipedia</oboInOwl:hasDbXref>
     </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/UO_0000037 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/UO_0000037"/>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/UO_0000038 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/UO_0000038"/>
     
 
 
@@ -144971,6 +145227,12 @@
         <owl:annotatedTarget>A magnetic flux density unit which is equal to one weber per square meter.</owl:annotatedTarget>
         <oboInOwl:hasDbXref>WordNet:WordNet</oboInOwl:hasDbXref>
     </owl:Axiom>
+    
+
+
+    <!-- http://purl.obolibrary.org/obo/UO_0000248 -->
+
+    <owl:Class rdf:about="http://purl.obolibrary.org/obo/UO_0000248"/>
     
 
 
